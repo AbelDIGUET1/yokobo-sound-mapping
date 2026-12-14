@@ -1,0 +1,6 @@
+dynamixel-sdk
+librosa
+numpy
+pandas
+scikit-learn
+matplotlib
